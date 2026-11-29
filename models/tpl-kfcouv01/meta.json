@@ -4171,9 +4171,7 @@
           "Prérequis sous comptoir drive",
           "Prérequis dans le plafond drive",
           "Ensemble prise d'ENC 2",
-          "Prérequis sous comptoir ENC 2",
-          "Mât CrashPoint",
-          "Prérequis CrashPoint"
+          "Prérequis sous comptoir ENC 2"
         ]
       },
       "visibleAlso": {
@@ -4340,8 +4338,6 @@
     "Drive – Prérequis dans le plafond drive",
     "Drive – Ensemble prise d'ENC 2",
     "Drive – Prérequis sous comptoir ENC 2",
-    "Drive – Mât CrashPoint",
-    "Drive – Prérequis CrashPoint",
     "KDS – Ensemble des prérequis présent",
     "KDS – Emplacement des KDS",
     "KDS – Présence du comptoir",
