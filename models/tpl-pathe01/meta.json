@@ -6552,6 +6552,9 @@
   ],
   "annexPhotos": [],
   "category": "Borne de commande",
+  "extraCategories": [
+    "Monnayeur"
+  ],
   "clients": [
     "Pathé Gaumont"
   ],

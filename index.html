@@ -717,7 +717,7 @@ if (LOGO_COLOR){ document.documentElement.style.setProperty("--logo", LOGO_COLOR
 document.title = `${APP_NAME} – remplir les PV d'installation`;
 const main = $("#main"), bar = $("#bar");
 
-const CATEGORIES = ["Borne de commande","Audio","DMB","Drive","Multiservice","Pointeuse","Sco/Aco","Ouverture","KFC","Autre"];
+const CATEGORIES = ["Borne de commande","Monnayeur","Audio","DMB","Drive","Multiservice","Pointeuse","Sco/Aco","Ouverture","KFC","Autre"];
 const TAXONOMY = [
   {client:"Tous clients", categories:CATEGORIES},
   {client:"McDonald's", categories:CATEGORIES},
@@ -910,7 +910,7 @@ async function fetchWithTimeout(url, kind, ms){
 }
 function tplRecord(m, meta, pdf, cur){
   const clientsArr = Array.isArray(meta.clients) ? meta.clients : (meta.client ? [meta.client] : []);
-  return {id:m.id, name:meta.name, shortName:meta.shortName||"", keywords:Array.isArray(meta.keywords)?meta.keywords:[], fields:meta.fields, annexPhotos:meta.annexPhotos||[], optionalPages:meta.optionalPages||[], covers:meta.covers||[], hidden:!!meta.hidden, packPhotos:!!meta.packPhotos, multiDay:meta.multiDay||null, reference:meta.reference||null, shades:meta.shades||[], clients:clientsArr, category:meta.category||"Autre", subCategory:meta.subCategory||"", pdf, createdAt:(cur&&cur.createdAt)||Date.now(), updatedAt:m.updatedAt||0, feedbackAt:m.feedbackAt||0, published:true};
+  return {id:m.id, name:meta.name, shortName:meta.shortName||"", keywords:Array.isArray(meta.keywords)?meta.keywords:[], fields:meta.fields, annexPhotos:meta.annexPhotos||[], optionalPages:meta.optionalPages||[], covers:meta.covers||[], hidden:!!meta.hidden, packPhotos:!!meta.packPhotos, multiDay:meta.multiDay||null, reference:meta.reference||null, shades:meta.shades||[], clients:clientsArr, category:meta.category||"Autre", extraCategories:Array.isArray(meta.extraCategories)?meta.extraCategories:[], subCategory:meta.subCategory||"", pdf, createdAt:(cur&&cur.createdAt)||Date.now(), updatedAt:m.updatedAt||0, feedbackAt:m.feedbackAt||0, published:true};
 }
 async function syncManifest(opts){
   opts = opts || {};
@@ -1024,6 +1024,7 @@ function tplClients(t){
 }
 function templatesForClient(tpls, clientName){ tpls = tpls.filter(t => !t.personal && !t.hidden); return clientName==="Tous clients" ? tpls : tpls.filter(t => tplClients(t).includes(clientName)); }
 function tplCategory(t){ const c = t.category; return CATEGORIES.includes(c) ? c : "Autre"; }
+function tplCategories(t){ const l=[tplCategory(t)]; for(const c of (t.extraCategories||[])) if(CATEGORIES.includes(c) && !l.includes(c)) l.push(c); return l; }
 const CATEGORY_ICONS = { "Borne de commande": "assets/logos/borne-k22.png", "Pointeuse": "assets/logos/pointeuse.png", "Sco/Aco": "assets/logos/sco-aco.png", "KFC": "assets/logos/kfc.png" };
 /* Icônes propres à un client + catégorie (ex. Drive de McDonald's) ; sinon l'icône de la catégorie */
 const CLIENT_CATEGORY_ICONS = { "McDonald's|Drive": "assets/logos/drive-coates.jpg" };
@@ -1171,7 +1172,7 @@ function renderSearch(tpls){
   const norm = s => String(s||"").toLowerCase();
   /* tous les mots tapés doivent se retrouver (nom, clients, rubrique, mots-clés), dans n'importe quel ordre */
   const toks = q.split(/\s+/).filter(Boolean);
-  const hits = tpls.filter(t => { if (t.hidden) return false; const hay = [t.name, t.shortName, ...(t.keywords||[]), ...tplClients(t), tplCategory(t)].map(norm).join(" | "); return toks.every(w => hay.includes(w)); });
+  const hits = tpls.filter(t => { if (t.hidden) return false; const hay = [t.name, t.shortName, ...(t.keywords||[]), ...tplClients(t), ...tplCategories(t)].map(norm).join(" | "); return toks.every(w => hay.includes(w)); });
   box.innerHTML = `<div class="sec-h"><h2>${hits.length} résultat${hits.length>1?"s":""}</h2></div>
     <div class="list">${hits.length ? hits.map(t => `<div class="row">${templateIconHtml(t)}<div class="main"><div class="name">${esc(t.name)}</div><div class="meta">${esc(tplClients(t).join(", "))} · ${esc(tplCategory(t))}</div></div>
       <div class="acts">${IS_TEST_BUILD?`<button class="btn sm ghost" data-calib="${t.id}">🛠</button>`:""}<button class="btn primary" data-new-draft="${t.id}">Nouveau rapport</button></div></div>`).join("") : `<div class="empty">Aucun modèle ne correspond à « ${esc(S.searchQ)} ».</div>`}</div>`;
@@ -1187,7 +1188,7 @@ async function showClient(clientName){
   const cd = clientDef(clientName) || {categories:["Autre"]};
   const tpls = await Store.all("templates");
   const forClient = templatesForClient(tpls, clientName);
-  const countFor = cat => forClient.filter(t => tplCategory(t)===cat).length;
+  const countFor = cat => forClient.filter(t => tplCategories(t).includes(cat)).length;
   const nonEmptyCategories = cd.categories.filter(cat => countFor(cat) > 0);
   main.innerHTML = `<div class="wrap">
     <div class="sec-h"><h2>${esc(clientName)}</h2></div>
@@ -1202,7 +1203,7 @@ async function showCategory(clientName, categoryName, subName){
   setBar(`<button class="btn sm" id="bk" aria-label="Retour">${ICON.back}</button><div class="title">${esc(label)}</div><div class="sp"></div><button class="btn sm" id="barProfile" aria-label="Mon profil">${ICON.user}</button>`);
   $("#bk").onclick = () => subName ? showCategory(clientName, categoryName) : showClient(clientName);
   $("#barProfile").onclick = () => showProfile();
-  const all = templatesForClient(await Store.all("templates"), clientName).filter(t => tplCategory(t)===categoryName);
+  const all = templatesForClient(await Store.all("templates"), clientName).filter(t => tplCategories(t).includes(categoryName));
   all.sort((a,b)=>a.name.localeCompare(b.name,"fr"));
   // sous-dossiers : un modèle peut porter "subCategory" ; ils s'affichent comme des dossiers dans leur rubrique
   const subs = subName ? [] : [...new Set(all.map(t => t.subCategory).filter(Boolean))].sort((x,y)=>x.localeCompare(y,"fr"));
