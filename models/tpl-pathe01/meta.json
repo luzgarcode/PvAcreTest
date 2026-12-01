@@ -1,0 +1,6570 @@
+{
+  "name": "Pathé Gaumont – PV d'installation (Aurora / K27 / Affinity Box)",
+  "fields": [
+    {
+      "id": "fe39479dd8",
+      "type": "text",
+      "label": "Nom du cinéma",
+      "group": "Informations générales du cinéma",
+      "page": 0,
+      "x": 320,
+      "y": 255,
+      "w": 243,
+      "h": 16,
+      "fontSize": 0,
+      "align": "left",
+      "options": [],
+      "choiceMode": "text",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "site-client"
+    },
+    {
+      "id": "fb8ead57df",
+      "type": "multiline",
+      "label": "Adresse du cinéma",
+      "group": "Informations générales du cinéma",
+      "page": 0,
+      "x": 318,
+      "y": 193,
+      "w": 246,
+      "h": 36,
+      "fontSize": 9.5,
+      "align": "left",
+      "options": [],
+      "choiceMode": "text",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": ""
+    },
+    {
+      "id": "fd1ad7c1cc",
+      "type": "text",
+      "label": "Numéro du cinéma",
+      "group": "Informations générales du cinéma",
+      "page": 0,
+      "x": 305,
+      "y": 233,
+      "w": 258,
+      "h": 16,
+      "fontSize": 0,
+      "align": "left",
+      "options": [],
+      "choiceMode": "text",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "site-number"
+    },
+    {
+      "id": "fe384c7170",
+      "type": "date",
+      "label": "Date d'installation",
+      "group": "Informations générales du cinéma",
+      "page": 0,
+      "x": 40,
+      "y": 373,
+      "w": 165,
+      "h": 16,
+      "fontSize": 0,
+      "align": "center",
+      "options": [],
+      "choiceMode": "text",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "eraseBg": true
+    },
+    {
+      "id": "f32b12d189",
+      "type": "text",
+      "label": "Technicien Acrelec – nom",
+      "group": "Contacts",
+      "page": 0,
+      "x": 34,
+      "y": 444,
+      "w": 318,
+      "h": 17,
+      "fontSize": 0,
+      "align": "left",
+      "options": [],
+      "choiceMode": "text",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "tech-name"
+    },
+    {
+      "id": "f5c6dab919",
+      "type": "text",
+      "label": "Technicien Acrelec – téléphone",
+      "group": "Contacts",
+      "page": 0,
+      "x": 358,
+      "y": 444,
+      "w": 205,
+      "h": 17,
+      "fontSize": 0,
+      "align": "left",
+      "options": [],
+      "choiceMode": "text",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "tech-phone"
+    },
+    {
+      "id": "f6a1f6e85a",
+      "type": "text",
+      "label": "Responsable cinéma – nom",
+      "group": "Contacts",
+      "page": 0,
+      "x": 34,
+      "y": 498,
+      "w": 320,
+      "h": 17,
+      "fontSize": 0,
+      "align": "left",
+      "options": [],
+      "choiceMode": "text",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": ""
+    },
+    {
+      "id": "f7beb7fb24",
+      "type": "text",
+      "label": "Responsable cinéma – téléphone",
+      "group": "Contacts",
+      "page": 0,
+      "x": 362,
+      "y": 498,
+      "w": 201,
+      "h": 17,
+      "fontSize": 0,
+      "align": "left",
+      "options": [],
+      "choiceMode": "text",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": ""
+    },
+    {
+      "id": "f92b575025",
+      "type": "text",
+      "label": "Responsable cinéma – e-mail",
+      "group": "Contacts",
+      "page": 0,
+      "x": 110,
+      "y": 520,
+      "w": 244,
+      "h": 15,
+      "fontSize": 0,
+      "align": "left",
+      "options": [],
+      "choiceMode": "text",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": ""
+    },
+    {
+      "id": "f89bd1b30d",
+      "type": "text",
+      "label": "Manager cinéma – nom",
+      "group": "Contacts",
+      "page": 0,
+      "x": 34,
+      "y": 569,
+      "w": 320,
+      "h": 17,
+      "fontSize": 0,
+      "align": "left",
+      "options": [],
+      "choiceMode": "text",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": ""
+    },
+    {
+      "id": "f833ac93b4",
+      "type": "text",
+      "label": "Manager cinéma – téléphone",
+      "group": "Contacts",
+      "page": 0,
+      "x": 362,
+      "y": 569,
+      "w": 201,
+      "h": 17,
+      "fontSize": 0,
+      "align": "left",
+      "options": [],
+      "choiceMode": "text",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": ""
+    },
+    {
+      "id": "f7e007ca32",
+      "type": "text",
+      "label": "Manager cinéma – e-mail",
+      "group": "Contacts",
+      "page": 0,
+      "x": 110,
+      "y": 592,
+      "w": 244,
+      "h": 15,
+      "fontSize": 0,
+      "align": "left",
+      "options": [],
+      "choiceMode": "text",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": ""
+    },
+    {
+      "id": "ffc2c20ed2",
+      "type": "text",
+      "label": "Nom de la borne 1",
+      "group": "Noms des bornes",
+      "page": 0,
+      "x": 138,
+      "y": 681.5,
+      "w": 425,
+      "h": 14.5,
+      "fontSize": 9.5,
+      "align": "left",
+      "options": [],
+      "choiceMode": "text",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": ""
+    },
+    {
+      "id": "fa1c8b8343",
+      "type": "text",
+      "label": "Nom de la borne 2",
+      "group": "Noms des bornes",
+      "page": 0,
+      "x": 138,
+      "y": 698.4,
+      "w": 425,
+      "h": 14.5,
+      "fontSize": 9.5,
+      "align": "left",
+      "options": [],
+      "choiceMode": "text",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": ""
+    },
+    {
+      "id": "fbf455ff5d",
+      "type": "text",
+      "label": "Nom de la borne 3",
+      "group": "Noms des bornes",
+      "page": 0,
+      "x": 138,
+      "y": 715.8,
+      "w": 425,
+      "h": 14.5,
+      "fontSize": 9.5,
+      "align": "left",
+      "options": [],
+      "choiceMode": "text",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": ""
+    },
+    {
+      "id": "f052bbc628",
+      "type": "check",
+      "label": "Installation de bornes « Aurora »",
+      "group": "Motif de l'installation",
+      "page": 1,
+      "x": 420,
+      "y": 641,
+      "w": 32,
+      "h": 13,
+      "fontSize": 0,
+      "align": "left",
+      "options": [],
+      "choiceMode": "text",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": ""
+    },
+    {
+      "id": "f87b0ec22f",
+      "type": "check",
+      "label": "Installation de blocs monnayeurs « Affinity Box »",
+      "group": "Motif de l'installation",
+      "page": 1,
+      "x": 420,
+      "y": 657,
+      "w": 32,
+      "h": 13,
+      "fontSize": 0,
+      "align": "left",
+      "options": [],
+      "choiceMode": "text",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": ""
+    },
+    {
+      "id": "f81b432a2f",
+      "type": "choice",
+      "label": "1. Mur et/ou sol conforme aux prérequis – Borne 1",
+      "group": "Installation physique de la borne",
+      "page": 2,
+      "x": 219.8,
+      "y": 326.8,
+      "w": 53.8,
+      "h": 24.2,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "1. Mur et/ou sol conforme aux prérequis",
+      "col": "Borne 1",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "f5aabd2ee2",
+      "type": "choice",
+      "label": "1. Mur et/ou sol conforme aux prérequis – Borne 2",
+      "group": "Installation physique de la borne",
+      "page": 2,
+      "x": 276.0,
+      "y": 326.8,
+      "w": 54.3,
+      "h": 24.2,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "1. Mur et/ou sol conforme aux prérequis",
+      "col": "Borne 2",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "f215079a93",
+      "type": "choice",
+      "label": "1. Mur et/ou sol conforme aux prérequis – Borne 3",
+      "group": "Installation physique de la borne",
+      "page": 2,
+      "x": 332.7,
+      "y": 326.8,
+      "w": 54.8,
+      "h": 24.2,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "1. Mur et/ou sol conforme aux prérequis",
+      "col": "Borne 3",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "f593c5da55",
+      "type": "choice",
+      "label": "1. Mur et/ou sol conforme aux prérequis – Borne 4",
+      "group": "Installation physique de la borne",
+      "page": 2,
+      "x": 389.9,
+      "y": 326.8,
+      "w": 54.4,
+      "h": 24.2,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "1. Mur et/ou sol conforme aux prérequis",
+      "col": "Borne 4",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "f57b4c4db5",
+      "type": "choice",
+      "label": "1. Mur et/ou sol conforme aux prérequis – Borne 5",
+      "group": "Installation physique de la borne",
+      "page": 2,
+      "x": 446.7,
+      "y": 326.8,
+      "w": 54.2,
+      "h": 24.2,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "1. Mur et/ou sol conforme aux prérequis",
+      "col": "Borne 5",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "ff763fc347",
+      "type": "choice",
+      "label": "1. Mur et/ou sol conforme aux prérequis – Borne 6",
+      "group": "Installation physique de la borne",
+      "page": 2,
+      "x": 503.3,
+      "y": 326.8,
+      "w": 56.8,
+      "h": 24.2,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "1. Mur et/ou sol conforme aux prérequis",
+      "col": "Borne 6",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "fe613a4104",
+      "type": "choice",
+      "label": "2. Stabilité de la borne (perçage conforme) – Borne 1",
+      "group": "Installation physique de la borne",
+      "page": 2,
+      "x": 219.8,
+      "y": 354.2,
+      "w": 53.8,
+      "h": 24.2,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "2. Stabilité de la borne (perçage conforme)",
+      "col": "Borne 1",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "fc9d984728",
+      "type": "choice",
+      "label": "2. Stabilité de la borne (perçage conforme) – Borne 2",
+      "group": "Installation physique de la borne",
+      "page": 2,
+      "x": 276.0,
+      "y": 354.2,
+      "w": 54.3,
+      "h": 24.2,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "2. Stabilité de la borne (perçage conforme)",
+      "col": "Borne 2",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "f3179c64d3",
+      "type": "choice",
+      "label": "2. Stabilité de la borne (perçage conforme) – Borne 3",
+      "group": "Installation physique de la borne",
+      "page": 2,
+      "x": 332.7,
+      "y": 354.2,
+      "w": 54.8,
+      "h": 24.2,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "2. Stabilité de la borne (perçage conforme)",
+      "col": "Borne 3",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "f49556ad22",
+      "type": "choice",
+      "label": "2. Stabilité de la borne (perçage conforme) – Borne 4",
+      "group": "Installation physique de la borne",
+      "page": 2,
+      "x": 389.9,
+      "y": 354.2,
+      "w": 54.4,
+      "h": 24.2,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "2. Stabilité de la borne (perçage conforme)",
+      "col": "Borne 4",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "fbeb8ebe14",
+      "type": "choice",
+      "label": "2. Stabilité de la borne (perçage conforme) – Borne 5",
+      "group": "Installation physique de la borne",
+      "page": 2,
+      "x": 446.7,
+      "y": 354.2,
+      "w": 54.2,
+      "h": 24.2,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "2. Stabilité de la borne (perçage conforme)",
+      "col": "Borne 5",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "f55506d823",
+      "type": "choice",
+      "label": "2. Stabilité de la borne (perçage conforme) – Borne 6",
+      "group": "Installation physique de la borne",
+      "page": 2,
+      "x": 503.3,
+      "y": 354.2,
+      "w": 56.8,
+      "h": 24.2,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "2. Stabilité de la borne (perçage conforme)",
+      "col": "Borne 6",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "f91628c34e",
+      "type": "choice",
+      "label": "3. Qualité extérieure de la borne (griffes, chocs) – Borne 1",
+      "group": "Aspect général de la borne",
+      "page": 2,
+      "x": 219.8,
+      "y": 431.9,
+      "w": 53.8,
+      "h": 25.7,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "3. Qualité extérieure de la borne (griffes, chocs)",
+      "col": "Borne 1",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "f35ea8c590",
+      "type": "choice",
+      "label": "3. Qualité extérieure de la borne (griffes, chocs) – Borne 2",
+      "group": "Aspect général de la borne",
+      "page": 2,
+      "x": 276.0,
+      "y": 431.9,
+      "w": 54.3,
+      "h": 25.7,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "3. Qualité extérieure de la borne (griffes, chocs)",
+      "col": "Borne 2",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "fb06070411",
+      "type": "choice",
+      "label": "3. Qualité extérieure de la borne (griffes, chocs) – Borne 3",
+      "group": "Aspect général de la borne",
+      "page": 2,
+      "x": 332.7,
+      "y": 431.9,
+      "w": 54.8,
+      "h": 25.7,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "3. Qualité extérieure de la borne (griffes, chocs)",
+      "col": "Borne 3",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "ff25726f69",
+      "type": "choice",
+      "label": "3. Qualité extérieure de la borne (griffes, chocs) – Borne 4",
+      "group": "Aspect général de la borne",
+      "page": 2,
+      "x": 389.9,
+      "y": 431.9,
+      "w": 54.4,
+      "h": 25.7,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "3. Qualité extérieure de la borne (griffes, chocs)",
+      "col": "Borne 4",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "f0352fb4cd",
+      "type": "choice",
+      "label": "3. Qualité extérieure de la borne (griffes, chocs) – Borne 5",
+      "group": "Aspect général de la borne",
+      "page": 2,
+      "x": 446.7,
+      "y": 431.9,
+      "w": 54.2,
+      "h": 25.7,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "3. Qualité extérieure de la borne (griffes, chocs)",
+      "col": "Borne 5",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "fef683e5e4",
+      "type": "choice",
+      "label": "3. Qualité extérieure de la borne (griffes, chocs) – Borne 6",
+      "group": "Aspect général de la borne",
+      "page": 2,
+      "x": 503.3,
+      "y": 431.9,
+      "w": 56.8,
+      "h": 25.7,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "3. Qualité extérieure de la borne (griffes, chocs)",
+      "col": "Borne 6",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "ff0fc450ca",
+      "type": "choice",
+      "label": "4. Câble réseau repéré – Borne 1",
+      "group": "Aspect général de la borne",
+      "page": 2,
+      "x": 219.8,
+      "y": 460.8,
+      "w": 53.8,
+      "h": 24.6,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "4. Câble réseau repéré",
+      "col": "Borne 1",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "f1454ac67d",
+      "type": "choice",
+      "label": "4. Câble réseau repéré – Borne 2",
+      "group": "Aspect général de la borne",
+      "page": 2,
+      "x": 276.0,
+      "y": 460.8,
+      "w": 54.3,
+      "h": 24.6,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "4. Câble réseau repéré",
+      "col": "Borne 2",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "f602723361",
+      "type": "choice",
+      "label": "4. Câble réseau repéré – Borne 3",
+      "group": "Aspect général de la borne",
+      "page": 2,
+      "x": 332.7,
+      "y": 460.8,
+      "w": 54.8,
+      "h": 24.6,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "4. Câble réseau repéré",
+      "col": "Borne 3",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "f2e5b406af",
+      "type": "choice",
+      "label": "4. Câble réseau repéré – Borne 4",
+      "group": "Aspect général de la borne",
+      "page": 2,
+      "x": 389.9,
+      "y": 460.8,
+      "w": 54.4,
+      "h": 24.6,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "4. Câble réseau repéré",
+      "col": "Borne 4",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "fab0d047d9",
+      "type": "choice",
+      "label": "4. Câble réseau repéré – Borne 5",
+      "group": "Aspect général de la borne",
+      "page": 2,
+      "x": 446.7,
+      "y": 460.8,
+      "w": 54.2,
+      "h": 24.6,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "4. Câble réseau repéré",
+      "col": "Borne 5",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "f3d72e39b2",
+      "type": "choice",
+      "label": "4. Câble réseau repéré – Borne 6",
+      "group": "Aspect général de la borne",
+      "page": 2,
+      "x": 503.3,
+      "y": 460.8,
+      "w": 56.8,
+      "h": 24.6,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "4. Câble réseau repéré",
+      "col": "Borne 6",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "ff39ead280",
+      "type": "choice",
+      "label": "5. Alimentation 230 V repérée – Borne 1",
+      "group": "Aspect général de la borne",
+      "page": 2,
+      "x": 219.8,
+      "y": 488.6,
+      "w": 53.8,
+      "h": 24.3,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "5. Alimentation 230 V repérée",
+      "col": "Borne 1",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "f6f75fd9a9",
+      "type": "choice",
+      "label": "5. Alimentation 230 V repérée – Borne 2",
+      "group": "Aspect général de la borne",
+      "page": 2,
+      "x": 276.0,
+      "y": 488.6,
+      "w": 54.3,
+      "h": 24.3,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "5. Alimentation 230 V repérée",
+      "col": "Borne 2",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "fcfd864b68",
+      "type": "choice",
+      "label": "5. Alimentation 230 V repérée – Borne 3",
+      "group": "Aspect général de la borne",
+      "page": 2,
+      "x": 332.7,
+      "y": 488.6,
+      "w": 54.8,
+      "h": 24.3,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "5. Alimentation 230 V repérée",
+      "col": "Borne 3",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "f422e9c24d",
+      "type": "choice",
+      "label": "5. Alimentation 230 V repérée – Borne 4",
+      "group": "Aspect général de la borne",
+      "page": 2,
+      "x": 389.9,
+      "y": 488.6,
+      "w": 54.4,
+      "h": 24.3,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "5. Alimentation 230 V repérée",
+      "col": "Borne 4",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "f4c489aecd",
+      "type": "choice",
+      "label": "5. Alimentation 230 V repérée – Borne 5",
+      "group": "Aspect général de la borne",
+      "page": 2,
+      "x": 446.7,
+      "y": 488.6,
+      "w": 54.2,
+      "h": 24.3,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "5. Alimentation 230 V repérée",
+      "col": "Borne 5",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "fdd968d01e",
+      "type": "choice",
+      "label": "5. Alimentation 230 V repérée – Borne 6",
+      "group": "Aspect général de la borne",
+      "page": 2,
+      "x": 503.3,
+      "y": 488.6,
+      "w": 56.8,
+      "h": 24.3,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "5. Alimentation 230 V repérée",
+      "col": "Borne 6",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "fc547d6232",
+      "type": "choice",
+      "label": "6. Jeu de clé I-Button (verte et jaune) – Borne 1",
+      "group": "Ouverture / fermeture des portes",
+      "page": 2,
+      "x": 219.8,
+      "y": 567.5,
+      "w": 53.8,
+      "h": 24.1,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "6. Jeu de clé I-Button (verte et jaune)",
+      "col": "Borne 1",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "f9acb11a2e",
+      "type": "choice",
+      "label": "6. Jeu de clé I-Button (verte et jaune) – Borne 2",
+      "group": "Ouverture / fermeture des portes",
+      "page": 2,
+      "x": 276.0,
+      "y": 567.5,
+      "w": 54.3,
+      "h": 24.1,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "6. Jeu de clé I-Button (verte et jaune)",
+      "col": "Borne 2",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "fd5c855d73",
+      "type": "choice",
+      "label": "6. Jeu de clé I-Button (verte et jaune) – Borne 3",
+      "group": "Ouverture / fermeture des portes",
+      "page": 2,
+      "x": 332.7,
+      "y": 567.5,
+      "w": 54.8,
+      "h": 24.1,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "6. Jeu de clé I-Button (verte et jaune)",
+      "col": "Borne 3",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "f85c07469b",
+      "type": "choice",
+      "label": "6. Jeu de clé I-Button (verte et jaune) – Borne 4",
+      "group": "Ouverture / fermeture des portes",
+      "page": 2,
+      "x": 389.9,
+      "y": 567.5,
+      "w": 54.4,
+      "h": 24.1,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "6. Jeu de clé I-Button (verte et jaune)",
+      "col": "Borne 4",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "f0cd4677ad",
+      "type": "choice",
+      "label": "6. Jeu de clé I-Button (verte et jaune) – Borne 5",
+      "group": "Ouverture / fermeture des portes",
+      "page": 2,
+      "x": 446.7,
+      "y": 567.5,
+      "w": 54.2,
+      "h": 24.1,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "6. Jeu de clé I-Button (verte et jaune)",
+      "col": "Borne 5",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "f81f377f02",
+      "type": "choice",
+      "label": "6. Jeu de clé I-Button (verte et jaune) – Borne 6",
+      "group": "Ouverture / fermeture des portes",
+      "page": 2,
+      "x": 503.3,
+      "y": 567.5,
+      "w": 56.8,
+      "h": 24.1,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "6. Jeu de clé I-Button (verte et jaune)",
+      "col": "Borne 6",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "f5bbef68c3",
+      "type": "choice",
+      "label": "7. Ouverture/fermeture de la porte d'accès – Borne 1",
+      "group": "Ouverture / fermeture des portes",
+      "page": 2,
+      "x": 219.8,
+      "y": 594.8,
+      "w": 53.8,
+      "h": 24.2,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "7. Ouverture/fermeture de la porte d'accès",
+      "col": "Borne 1",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "fca3fac975",
+      "type": "choice",
+      "label": "7. Ouverture/fermeture de la porte d'accès – Borne 2",
+      "group": "Ouverture / fermeture des portes",
+      "page": 2,
+      "x": 276.0,
+      "y": 594.8,
+      "w": 54.3,
+      "h": 24.2,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "7. Ouverture/fermeture de la porte d'accès",
+      "col": "Borne 2",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "fe0bfb6707",
+      "type": "choice",
+      "label": "7. Ouverture/fermeture de la porte d'accès – Borne 3",
+      "group": "Ouverture / fermeture des portes",
+      "page": 2,
+      "x": 332.7,
+      "y": 594.8,
+      "w": 54.8,
+      "h": 24.2,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "7. Ouverture/fermeture de la porte d'accès",
+      "col": "Borne 3",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "fc305320db",
+      "type": "choice",
+      "label": "7. Ouverture/fermeture de la porte d'accès – Borne 4",
+      "group": "Ouverture / fermeture des portes",
+      "page": 2,
+      "x": 389.9,
+      "y": 594.8,
+      "w": 54.4,
+      "h": 24.2,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "7. Ouverture/fermeture de la porte d'accès",
+      "col": "Borne 4",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "f9c5041784",
+      "type": "choice",
+      "label": "7. Ouverture/fermeture de la porte d'accès – Borne 5",
+      "group": "Ouverture / fermeture des portes",
+      "page": 2,
+      "x": 446.7,
+      "y": 594.8,
+      "w": 54.2,
+      "h": 24.2,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "7. Ouverture/fermeture de la porte d'accès",
+      "col": "Borne 5",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "f668354de1",
+      "type": "choice",
+      "label": "7. Ouverture/fermeture de la porte d'accès – Borne 6",
+      "group": "Ouverture / fermeture des portes",
+      "page": 2,
+      "x": 503.3,
+      "y": 594.8,
+      "w": 56.8,
+      "h": 24.2,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "7. Ouverture/fermeture de la porte d'accès",
+      "col": "Borne 6",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "fd6732a2cc",
+      "type": "choice",
+      "label": "8. Ouverture/fermeture de la trappe imprimante – Borne 1",
+      "group": "Ouverture / fermeture des portes",
+      "page": 2,
+      "x": 219.8,
+      "y": 622.2,
+      "w": 53.8,
+      "h": 24.0,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "8. Ouverture/fermeture de la trappe imprimante",
+      "col": "Borne 1",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "f44383cc25",
+      "type": "choice",
+      "label": "8. Ouverture/fermeture de la trappe imprimante – Borne 2",
+      "group": "Ouverture / fermeture des portes",
+      "page": 2,
+      "x": 276.0,
+      "y": 622.2,
+      "w": 54.3,
+      "h": 24.0,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "8. Ouverture/fermeture de la trappe imprimante",
+      "col": "Borne 2",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "f0171dd137",
+      "type": "choice",
+      "label": "8. Ouverture/fermeture de la trappe imprimante – Borne 3",
+      "group": "Ouverture / fermeture des portes",
+      "page": 2,
+      "x": 332.7,
+      "y": 622.2,
+      "w": 54.8,
+      "h": 24.0,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "8. Ouverture/fermeture de la trappe imprimante",
+      "col": "Borne 3",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "f59a2de08d",
+      "type": "choice",
+      "label": "8. Ouverture/fermeture de la trappe imprimante – Borne 4",
+      "group": "Ouverture / fermeture des portes",
+      "page": 2,
+      "x": 389.9,
+      "y": 622.2,
+      "w": 54.4,
+      "h": 24.0,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "8. Ouverture/fermeture de la trappe imprimante",
+      "col": "Borne 4",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "f94486f9ab",
+      "type": "choice",
+      "label": "8. Ouverture/fermeture de la trappe imprimante – Borne 5",
+      "group": "Ouverture / fermeture des portes",
+      "page": 2,
+      "x": 446.7,
+      "y": 622.2,
+      "w": 54.2,
+      "h": 24.0,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "8. Ouverture/fermeture de la trappe imprimante",
+      "col": "Borne 5",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "f233b301dd",
+      "type": "choice",
+      "label": "8. Ouverture/fermeture de la trappe imprimante – Borne 6",
+      "group": "Ouverture / fermeture des portes",
+      "page": 2,
+      "x": 503.3,
+      "y": 622.2,
+      "w": 56.8,
+      "h": 24.0,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "8. Ouverture/fermeture de la trappe imprimante",
+      "col": "Borne 6",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "fdf2164de4",
+      "type": "choice",
+      "label": "9. Roulette de stabilité et de maintien de la porte bien fixée – Borne 1",
+      "group": "Ouverture / fermeture des portes",
+      "page": 2,
+      "x": 219.8,
+      "y": 649.4,
+      "w": 53.8,
+      "h": 37.6,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "9. Roulette de stabilité et de maintien de la porte bien fixée",
+      "col": "Borne 1",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "fcea1a2fbf",
+      "type": "choice",
+      "label": "9. Roulette de stabilité et de maintien de la porte bien fixée – Borne 2",
+      "group": "Ouverture / fermeture des portes",
+      "page": 2,
+      "x": 276.0,
+      "y": 649.4,
+      "w": 54.3,
+      "h": 37.6,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "9. Roulette de stabilité et de maintien de la porte bien fixée",
+      "col": "Borne 2",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "fa8f24072c",
+      "type": "choice",
+      "label": "9. Roulette de stabilité et de maintien de la porte bien fixée – Borne 3",
+      "group": "Ouverture / fermeture des portes",
+      "page": 2,
+      "x": 332.7,
+      "y": 649.4,
+      "w": 54.8,
+      "h": 37.6,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "9. Roulette de stabilité et de maintien de la porte bien fixée",
+      "col": "Borne 3",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "fb9b2b15ae",
+      "type": "choice",
+      "label": "9. Roulette de stabilité et de maintien de la porte bien fixée – Borne 4",
+      "group": "Ouverture / fermeture des portes",
+      "page": 2,
+      "x": 389.9,
+      "y": 649.4,
+      "w": 54.4,
+      "h": 37.6,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "9. Roulette de stabilité et de maintien de la porte bien fixée",
+      "col": "Borne 4",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "fe31cdedc0",
+      "type": "choice",
+      "label": "9. Roulette de stabilité et de maintien de la porte bien fixée – Borne 5",
+      "group": "Ouverture / fermeture des portes",
+      "page": 2,
+      "x": 446.7,
+      "y": 649.4,
+      "w": 54.2,
+      "h": 37.6,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "9. Roulette de stabilité et de maintien de la porte bien fixée",
+      "col": "Borne 5",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "fffad9508c",
+      "type": "choice",
+      "label": "9. Roulette de stabilité et de maintien de la porte bien fixée – Borne 6",
+      "group": "Ouverture / fermeture des portes",
+      "page": 2,
+      "x": 503.3,
+      "y": 649.4,
+      "w": 56.8,
+      "h": 37.6,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "9. Roulette de stabilité et de maintien de la porte bien fixée",
+      "col": "Borne 6",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "f4422bae0f",
+      "type": "choice",
+      "label": "10. Test des boutons reset PC – Borne 1",
+      "group": "Test arrêt / marche de la borne",
+      "page": 3,
+      "x": 220.0,
+      "y": 169.9,
+      "w": 53.9,
+      "h": 17.3,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "10. Test des boutons reset PC",
+      "col": "Borne 1",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "f50679cae3",
+      "type": "choice",
+      "label": "10. Test des boutons reset PC – Borne 2",
+      "group": "Test arrêt / marche de la borne",
+      "page": 3,
+      "x": 276.3,
+      "y": 169.9,
+      "w": 54.2,
+      "h": 17.3,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "10. Test des boutons reset PC",
+      "col": "Borne 2",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "f0b133e7b1",
+      "type": "choice",
+      "label": "10. Test des boutons reset PC – Borne 3",
+      "group": "Test arrêt / marche de la borne",
+      "page": 3,
+      "x": 332.9,
+      "y": 169.9,
+      "w": 55.5,
+      "h": 17.3,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "10. Test des boutons reset PC",
+      "col": "Borne 3",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "febb721e63",
+      "type": "choice",
+      "label": "10. Test des boutons reset PC – Borne 4",
+      "group": "Test arrêt / marche de la borne",
+      "page": 3,
+      "x": 390.8,
+      "y": 169.9,
+      "w": 54.3,
+      "h": 17.3,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "10. Test des boutons reset PC",
+      "col": "Borne 4",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "feb6290acf",
+      "type": "choice",
+      "label": "10. Test des boutons reset PC – Borne 5",
+      "group": "Test arrêt / marche de la borne",
+      "page": 3,
+      "x": 447.5,
+      "y": 169.9,
+      "w": 54.5,
+      "h": 17.3,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "10. Test des boutons reset PC",
+      "col": "Borne 5",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "f07337cd60",
+      "type": "choice",
+      "label": "10. Test des boutons reset PC – Borne 6",
+      "group": "Test arrêt / marche de la borne",
+      "page": 3,
+      "x": 504.4,
+      "y": 169.9,
+      "w": 56.0,
+      "h": 17.3,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "10. Test des boutons reset PC",
+      "col": "Borne 6",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "f8ae67be41",
+      "type": "choice",
+      "label": "11. Test des boutons reset TPE – Borne 1",
+      "group": "Test arrêt / marche de la borne",
+      "page": 3,
+      "x": 220.0,
+      "y": 190.4,
+      "w": 53.9,
+      "h": 17.3,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "11. Test des boutons reset TPE",
+      "col": "Borne 1",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "ff5c0af23c",
+      "type": "choice",
+      "label": "11. Test des boutons reset TPE – Borne 2",
+      "group": "Test arrêt / marche de la borne",
+      "page": 3,
+      "x": 276.3,
+      "y": 190.4,
+      "w": 54.2,
+      "h": 17.3,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "11. Test des boutons reset TPE",
+      "col": "Borne 2",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "f679d6a98e",
+      "type": "choice",
+      "label": "11. Test des boutons reset TPE – Borne 3",
+      "group": "Test arrêt / marche de la borne",
+      "page": 3,
+      "x": 332.9,
+      "y": 190.4,
+      "w": 55.5,
+      "h": 17.3,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "11. Test des boutons reset TPE",
+      "col": "Borne 3",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "f82fa6667f",
+      "type": "choice",
+      "label": "11. Test des boutons reset TPE – Borne 4",
+      "group": "Test arrêt / marche de la borne",
+      "page": 3,
+      "x": 390.8,
+      "y": 190.4,
+      "w": 54.3,
+      "h": 17.3,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "11. Test des boutons reset TPE",
+      "col": "Borne 4",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "f711c210e9",
+      "type": "choice",
+      "label": "11. Test des boutons reset TPE – Borne 5",
+      "group": "Test arrêt / marche de la borne",
+      "page": 3,
+      "x": 447.5,
+      "y": 190.4,
+      "w": 54.5,
+      "h": 17.3,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "11. Test des boutons reset TPE",
+      "col": "Borne 5",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "f32c3c151a",
+      "type": "choice",
+      "label": "11. Test des boutons reset TPE – Borne 6",
+      "group": "Test arrêt / marche de la borne",
+      "page": 3,
+      "x": 504.4,
+      "y": 190.4,
+      "w": 56.0,
+      "h": 17.3,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "11. Test des boutons reset TPE",
+      "col": "Borne 6",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "f0cc54cdaf",
+      "type": "choice",
+      "label": "12. Lisibilité de l'écran – Borne 1",
+      "group": "Écran",
+      "page": 3,
+      "x": 220.0,
+      "y": 276.2,
+      "w": 53.9,
+      "h": 13.7,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "12. Lisibilité de l'écran",
+      "col": "Borne 1",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "ffe95d8cd8",
+      "type": "choice",
+      "label": "12. Lisibilité de l'écran – Borne 2",
+      "group": "Écran",
+      "page": 3,
+      "x": 276.3,
+      "y": 276.2,
+      "w": 54.2,
+      "h": 13.7,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "12. Lisibilité de l'écran",
+      "col": "Borne 2",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "fc41f6da55",
+      "type": "choice",
+      "label": "12. Lisibilité de l'écran – Borne 3",
+      "group": "Écran",
+      "page": 3,
+      "x": 332.9,
+      "y": 276.2,
+      "w": 55.5,
+      "h": 13.7,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "12. Lisibilité de l'écran",
+      "col": "Borne 3",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "f1c50c6a8e",
+      "type": "choice",
+      "label": "12. Lisibilité de l'écran – Borne 4",
+      "group": "Écran",
+      "page": 3,
+      "x": 390.8,
+      "y": 276.2,
+      "w": 54.3,
+      "h": 13.7,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "12. Lisibilité de l'écran",
+      "col": "Borne 4",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "f92774fb6c",
+      "type": "choice",
+      "label": "12. Lisibilité de l'écran – Borne 5",
+      "group": "Écran",
+      "page": 3,
+      "x": 447.5,
+      "y": 276.2,
+      "w": 54.5,
+      "h": 13.7,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "12. Lisibilité de l'écran",
+      "col": "Borne 5",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "f8f4312fd4",
+      "type": "choice",
+      "label": "12. Lisibilité de l'écran – Borne 6",
+      "group": "Écran",
+      "page": 3,
+      "x": 504.4,
+      "y": 276.2,
+      "w": 56.0,
+      "h": 13.7,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "12. Lisibilité de l'écran",
+      "col": "Borne 6",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "f74795efc2",
+      "type": "choice",
+      "label": "13. Fonctionnement de la dalle tactile – Borne 1",
+      "group": "Écran",
+      "page": 3,
+      "x": 220.0,
+      "y": 293.1,
+      "w": 53.9,
+      "h": 13.7,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "13. Fonctionnement de la dalle tactile",
+      "col": "Borne 1",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "fa3188313f",
+      "type": "choice",
+      "label": "13. Fonctionnement de la dalle tactile – Borne 2",
+      "group": "Écran",
+      "page": 3,
+      "x": 276.3,
+      "y": 293.1,
+      "w": 54.2,
+      "h": 13.7,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "13. Fonctionnement de la dalle tactile",
+      "col": "Borne 2",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "f96fa114a4",
+      "type": "choice",
+      "label": "13. Fonctionnement de la dalle tactile – Borne 3",
+      "group": "Écran",
+      "page": 3,
+      "x": 332.9,
+      "y": 293.1,
+      "w": 55.5,
+      "h": 13.7,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "13. Fonctionnement de la dalle tactile",
+      "col": "Borne 3",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "fc03192df1",
+      "type": "choice",
+      "label": "13. Fonctionnement de la dalle tactile – Borne 4",
+      "group": "Écran",
+      "page": 3,
+      "x": 390.8,
+      "y": 293.1,
+      "w": 54.3,
+      "h": 13.7,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "13. Fonctionnement de la dalle tactile",
+      "col": "Borne 4",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "f70d479152",
+      "type": "choice",
+      "label": "13. Fonctionnement de la dalle tactile – Borne 5",
+      "group": "Écran",
+      "page": 3,
+      "x": 447.5,
+      "y": 293.1,
+      "w": 54.5,
+      "h": 13.7,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "13. Fonctionnement de la dalle tactile",
+      "col": "Borne 5",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "ff3b430ede",
+      "type": "choice",
+      "label": "13. Fonctionnement de la dalle tactile – Borne 6",
+      "group": "Écran",
+      "page": 3,
+      "x": 504.4,
+      "y": 293.1,
+      "w": 56.0,
+      "h": 13.7,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "13. Fonctionnement de la dalle tactile",
+      "col": "Borne 6",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "f061b5ac8f",
+      "type": "choice",
+      "label": "14. Raccordement des prises RJ45 (borne et panneau de brassage) – Borne 1",
+      "group": "Réseau",
+      "page": 3,
+      "x": 220.0,
+      "y": 392.0,
+      "w": 53.9,
+      "h": 37.6,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "14. Raccordement des prises RJ45 (borne et panneau de brassage)",
+      "col": "Borne 1",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "fb15df1599",
+      "type": "choice",
+      "label": "14. Raccordement des prises RJ45 (borne et panneau de brassage) – Borne 2",
+      "group": "Réseau",
+      "page": 3,
+      "x": 276.3,
+      "y": 392.0,
+      "w": 54.2,
+      "h": 37.6,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "14. Raccordement des prises RJ45 (borne et panneau de brassage)",
+      "col": "Borne 2",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "f632b5ee7f",
+      "type": "choice",
+      "label": "14. Raccordement des prises RJ45 (borne et panneau de brassage) – Borne 3",
+      "group": "Réseau",
+      "page": 3,
+      "x": 332.9,
+      "y": 392.0,
+      "w": 55.5,
+      "h": 37.6,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "14. Raccordement des prises RJ45 (borne et panneau de brassage)",
+      "col": "Borne 3",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "f602176db5",
+      "type": "choice",
+      "label": "14. Raccordement des prises RJ45 (borne et panneau de brassage) – Borne 4",
+      "group": "Réseau",
+      "page": 3,
+      "x": 390.8,
+      "y": 392.0,
+      "w": 54.3,
+      "h": 37.6,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "14. Raccordement des prises RJ45 (borne et panneau de brassage)",
+      "col": "Borne 4",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "f2c92d0c5d",
+      "type": "choice",
+      "label": "14. Raccordement des prises RJ45 (borne et panneau de brassage) – Borne 5",
+      "group": "Réseau",
+      "page": 3,
+      "x": 447.5,
+      "y": 392.0,
+      "w": 54.5,
+      "h": 37.6,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "14. Raccordement des prises RJ45 (borne et panneau de brassage)",
+      "col": "Borne 5",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "f585a70b84",
+      "type": "choice",
+      "label": "14. Raccordement des prises RJ45 (borne et panneau de brassage) – Borne 6",
+      "group": "Réseau",
+      "page": 3,
+      "x": 504.4,
+      "y": 392.0,
+      "w": 56.0,
+      "h": 37.6,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "14. Raccordement des prises RJ45 (borne et panneau de brassage)",
+      "col": "Borne 6",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "fdfdb70863",
+      "type": "choice",
+      "label": "15. Fonctionnement du scanner – Borne 1",
+      "group": "Contrôle des périphériques – Logiciel",
+      "page": 3,
+      "x": 220.0,
+      "y": 546.1,
+      "w": 53.9,
+      "h": 37.6,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "15. Fonctionnement du scanner",
+      "col": "Borne 1",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "f342de7c58",
+      "type": "choice",
+      "label": "15. Fonctionnement du scanner – Borne 2",
+      "group": "Contrôle des périphériques – Logiciel",
+      "page": 3,
+      "x": 276.3,
+      "y": 546.1,
+      "w": 54.2,
+      "h": 37.6,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "15. Fonctionnement du scanner",
+      "col": "Borne 2",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "f1fc6bd72a",
+      "type": "choice",
+      "label": "15. Fonctionnement du scanner – Borne 3",
+      "group": "Contrôle des périphériques – Logiciel",
+      "page": 3,
+      "x": 332.9,
+      "y": 546.1,
+      "w": 55.5,
+      "h": 37.6,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "15. Fonctionnement du scanner",
+      "col": "Borne 3",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "f88bbdc950",
+      "type": "choice",
+      "label": "15. Fonctionnement du scanner – Borne 4",
+      "group": "Contrôle des périphériques – Logiciel",
+      "page": 3,
+      "x": 390.8,
+      "y": 546.1,
+      "w": 54.3,
+      "h": 37.6,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "15. Fonctionnement du scanner",
+      "col": "Borne 4",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "fe3fa9bcad",
+      "type": "choice",
+      "label": "15. Fonctionnement du scanner – Borne 5",
+      "group": "Contrôle des périphériques – Logiciel",
+      "page": 3,
+      "x": 447.5,
+      "y": 546.1,
+      "w": 54.5,
+      "h": 37.6,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "15. Fonctionnement du scanner",
+      "col": "Borne 5",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "f9c08a0232",
+      "type": "choice",
+      "label": "15. Fonctionnement du scanner – Borne 6",
+      "group": "Contrôle des périphériques – Logiciel",
+      "page": 3,
+      "x": 504.4,
+      "y": 546.1,
+      "w": 56.0,
+      "h": 37.6,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "15. Fonctionnement du scanner",
+      "col": "Borne 6",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "f705579a94",
+      "type": "choice",
+      "label": "16. Absence de veille de l'écran – Borne 1",
+      "group": "Contrôle des périphériques – Logiciel",
+      "page": 3,
+      "x": 220.0,
+      "y": 586.9,
+      "w": 53.9,
+      "h": 37.6,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "16. Absence de veille de l'écran",
+      "col": "Borne 1",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "f835e3fe0d",
+      "type": "choice",
+      "label": "16. Absence de veille de l'écran – Borne 2",
+      "group": "Contrôle des périphériques – Logiciel",
+      "page": 3,
+      "x": 276.3,
+      "y": 586.9,
+      "w": 54.2,
+      "h": 37.6,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "16. Absence de veille de l'écran",
+      "col": "Borne 2",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "fe51415132",
+      "type": "choice",
+      "label": "16. Absence de veille de l'écran – Borne 3",
+      "group": "Contrôle des périphériques – Logiciel",
+      "page": 3,
+      "x": 332.9,
+      "y": 586.9,
+      "w": 55.5,
+      "h": 37.6,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "16. Absence de veille de l'écran",
+      "col": "Borne 3",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "f3220df7c0",
+      "type": "choice",
+      "label": "16. Absence de veille de l'écran – Borne 4",
+      "group": "Contrôle des périphériques – Logiciel",
+      "page": 3,
+      "x": 390.8,
+      "y": 586.9,
+      "w": 54.3,
+      "h": 37.6,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "16. Absence de veille de l'écran",
+      "col": "Borne 4",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "f93d35e2d6",
+      "type": "choice",
+      "label": "16. Absence de veille de l'écran – Borne 5",
+      "group": "Contrôle des périphériques – Logiciel",
+      "page": 3,
+      "x": 447.5,
+      "y": 586.9,
+      "w": 54.5,
+      "h": 37.6,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "16. Absence de veille de l'écran",
+      "col": "Borne 5",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "f40c06d573",
+      "type": "choice",
+      "label": "16. Absence de veille de l'écran – Borne 6",
+      "group": "Contrôle des périphériques – Logiciel",
+      "page": 3,
+      "x": 504.4,
+      "y": 586.9,
+      "w": 56.0,
+      "h": 37.6,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "16. Absence de veille de l'écran",
+      "col": "Borne 6",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "fe0fad8859",
+      "type": "choice",
+      "label": "17. Démarrage automatique de la borne (horaire BIOS) – Borne 1",
+      "group": "Contrôle des périphériques – Logiciel",
+      "page": 3,
+      "x": 220.0,
+      "y": 627.7,
+      "w": 53.9,
+      "h": 77.8,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "17. Démarrage automatique de la borne (horaire BIOS)",
+      "col": "Borne 1",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "f09eb4b53b",
+      "type": "choice",
+      "label": "17. Démarrage automatique de la borne (horaire BIOS) – Borne 2",
+      "group": "Contrôle des périphériques – Logiciel",
+      "page": 3,
+      "x": 276.3,
+      "y": 627.7,
+      "w": 54.2,
+      "h": 77.8,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "17. Démarrage automatique de la borne (horaire BIOS)",
+      "col": "Borne 2",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "faade4566a",
+      "type": "choice",
+      "label": "17. Démarrage automatique de la borne (horaire BIOS) – Borne 3",
+      "group": "Contrôle des périphériques – Logiciel",
+      "page": 3,
+      "x": 332.9,
+      "y": 627.7,
+      "w": 55.5,
+      "h": 77.8,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "17. Démarrage automatique de la borne (horaire BIOS)",
+      "col": "Borne 3",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "f4c50431d7",
+      "type": "choice",
+      "label": "17. Démarrage automatique de la borne (horaire BIOS) – Borne 4",
+      "group": "Contrôle des périphériques – Logiciel",
+      "page": 3,
+      "x": 390.8,
+      "y": 627.7,
+      "w": 54.3,
+      "h": 77.8,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "17. Démarrage automatique de la borne (horaire BIOS)",
+      "col": "Borne 4",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "fb78896d2e",
+      "type": "choice",
+      "label": "17. Démarrage automatique de la borne (horaire BIOS) – Borne 5",
+      "group": "Contrôle des périphériques – Logiciel",
+      "page": 3,
+      "x": 447.5,
+      "y": 627.7,
+      "w": 54.5,
+      "h": 77.8,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "17. Démarrage automatique de la borne (horaire BIOS)",
+      "col": "Borne 5",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "fbddc5a38a",
+      "type": "choice",
+      "label": "17. Démarrage automatique de la borne (horaire BIOS) – Borne 6",
+      "group": "Contrôle des périphériques – Logiciel",
+      "page": 3,
+      "x": 504.4,
+      "y": 627.7,
+      "w": 56.0,
+      "h": 77.8,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "17. Démarrage automatique de la borne (horaire BIOS)",
+      "col": "Borne 6",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "f02c372c0a",
+      "type": "choice",
+      "label": "18. Lancement de l'application (compte admin) puis test par le contact du site – Borne 1",
+      "group": "Contrôle des périphériques – Logiciel",
+      "page": 3,
+      "x": 220.0,
+      "y": 708.7,
+      "w": 53.9,
+      "h": 64.5,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "18. Lancement de l'application (compte admin) puis test par le contact du site",
+      "col": "Borne 1",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "f24c2af924",
+      "type": "choice",
+      "label": "18. Lancement de l'application (compte admin) puis test par le contact du site – Borne 2",
+      "group": "Contrôle des périphériques – Logiciel",
+      "page": 3,
+      "x": 276.3,
+      "y": 708.7,
+      "w": 54.2,
+      "h": 64.5,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "18. Lancement de l'application (compte admin) puis test par le contact du site",
+      "col": "Borne 2",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "fade78e335",
+      "type": "choice",
+      "label": "18. Lancement de l'application (compte admin) puis test par le contact du site – Borne 3",
+      "group": "Contrôle des périphériques – Logiciel",
+      "page": 3,
+      "x": 332.9,
+      "y": 708.7,
+      "w": 55.5,
+      "h": 64.5,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "18. Lancement de l'application (compte admin) puis test par le contact du site",
+      "col": "Borne 3",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "fe54f7f55e",
+      "type": "choice",
+      "label": "18. Lancement de l'application (compte admin) puis test par le contact du site – Borne 4",
+      "group": "Contrôle des périphériques – Logiciel",
+      "page": 3,
+      "x": 390.8,
+      "y": 708.7,
+      "w": 54.3,
+      "h": 64.5,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "18. Lancement de l'application (compte admin) puis test par le contact du site",
+      "col": "Borne 4",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "fb6a982a62",
+      "type": "choice",
+      "label": "18. Lancement de l'application (compte admin) puis test par le contact du site – Borne 5",
+      "group": "Contrôle des périphériques – Logiciel",
+      "page": 3,
+      "x": 447.5,
+      "y": 708.7,
+      "w": 54.5,
+      "h": 64.5,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "18. Lancement de l'application (compte admin) puis test par le contact du site",
+      "col": "Borne 5",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "f8732b2ddf",
+      "type": "choice",
+      "label": "18. Lancement de l'application (compte admin) puis test par le contact du site – Borne 6",
+      "group": "Contrôle des périphériques – Logiciel",
+      "page": 3,
+      "x": 504.4,
+      "y": 708.7,
+      "w": 56.0,
+      "h": 64.5,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "18. Lancement de l'application (compte admin) puis test par le contact du site",
+      "col": "Borne 6",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "f5b2cd25b7",
+      "type": "choice",
+      "label": "19. Lecture de code (code-barres + smartphone, ±30°) – Borne 1",
+      "group": "Scanner",
+      "page": 4,
+      "x": 220.0,
+      "y": 229.3,
+      "w": 53.9,
+      "h": 77.9,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "19. Lecture de code (code-barres + smartphone, ±30°)",
+      "col": "Borne 1",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "f299e1ab45",
+      "type": "choice",
+      "label": "19. Lecture de code (code-barres + smartphone, ±30°) – Borne 2",
+      "group": "Scanner",
+      "page": 4,
+      "x": 276.3,
+      "y": 229.3,
+      "w": 54.2,
+      "h": 77.9,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "19. Lecture de code (code-barres + smartphone, ±30°)",
+      "col": "Borne 2",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "f32b4ae1af",
+      "type": "choice",
+      "label": "19. Lecture de code (code-barres + smartphone, ±30°) – Borne 3",
+      "group": "Scanner",
+      "page": 4,
+      "x": 332.9,
+      "y": 229.3,
+      "w": 55.5,
+      "h": 77.9,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "19. Lecture de code (code-barres + smartphone, ±30°)",
+      "col": "Borne 3",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "f52e744bf5",
+      "type": "choice",
+      "label": "19. Lecture de code (code-barres + smartphone, ±30°) – Borne 4",
+      "group": "Scanner",
+      "page": 4,
+      "x": 390.8,
+      "y": 229.3,
+      "w": 54.3,
+      "h": 77.9,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "19. Lecture de code (code-barres + smartphone, ±30°)",
+      "col": "Borne 4",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "fc29149364",
+      "type": "choice",
+      "label": "19. Lecture de code (code-barres + smartphone, ±30°) – Borne 5",
+      "group": "Scanner",
+      "page": 4,
+      "x": 447.5,
+      "y": 229.3,
+      "w": 54.5,
+      "h": 77.9,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "19. Lecture de code (code-barres + smartphone, ±30°)",
+      "col": "Borne 5",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "fdf1312277",
+      "type": "choice",
+      "label": "19. Lecture de code (code-barres + smartphone, ±30°) – Borne 6",
+      "group": "Scanner",
+      "page": 4,
+      "x": 504.4,
+      "y": 229.3,
+      "w": 56.0,
+      "h": 77.9,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "19. Lecture de code (code-barres + smartphone, ±30°)",
+      "col": "Borne 6",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "feb067dcf0",
+      "type": "choice",
+      "label": "20. Impression d'un ticket test – Borne 1",
+      "group": "Imprimante",
+      "page": 4,
+      "x": 220.0,
+      "y": 377.1,
+      "w": 53.9,
+      "h": 14.6,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "20. Impression d'un ticket test",
+      "col": "Borne 1",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "f4947eb1af",
+      "type": "choice",
+      "label": "20. Impression d'un ticket test – Borne 2",
+      "group": "Imprimante",
+      "page": 4,
+      "x": 276.3,
+      "y": 377.1,
+      "w": 54.2,
+      "h": 14.6,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "20. Impression d'un ticket test",
+      "col": "Borne 2",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "fdcb268efe",
+      "type": "choice",
+      "label": "20. Impression d'un ticket test – Borne 3",
+      "group": "Imprimante",
+      "page": 4,
+      "x": 332.9,
+      "y": 377.1,
+      "w": 55.5,
+      "h": 14.6,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "20. Impression d'un ticket test",
+      "col": "Borne 3",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "f2ced0032b",
+      "type": "choice",
+      "label": "20. Impression d'un ticket test – Borne 4",
+      "group": "Imprimante",
+      "page": 4,
+      "x": 390.8,
+      "y": 377.1,
+      "w": 54.3,
+      "h": 14.6,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "20. Impression d'un ticket test",
+      "col": "Borne 4",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "fd7677c737",
+      "type": "choice",
+      "label": "20. Impression d'un ticket test – Borne 5",
+      "group": "Imprimante",
+      "page": 4,
+      "x": 447.5,
+      "y": 377.1,
+      "w": 54.5,
+      "h": 14.6,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "20. Impression d'un ticket test",
+      "col": "Borne 5",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "fd5c1e191d",
+      "type": "choice",
+      "label": "20. Impression d'un ticket test – Borne 6",
+      "group": "Imprimante",
+      "page": 4,
+      "x": 504.4,
+      "y": 377.1,
+      "w": 56.0,
+      "h": 14.6,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "20. Impression d'un ticket test",
+      "col": "Borne 6",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "f0898db4f4",
+      "type": "choice",
+      "label": "21. Achat d'un billet jusqu'à l'envoi du prix au TPE (sans carte) – Borne 1",
+      "group": "Monétique",
+      "page": 4,
+      "x": 220.0,
+      "y": 461.6,
+      "w": 53.9,
+      "h": 91.4,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "21. Achat d'un billet jusqu'à l'envoi du prix au TPE (sans carte)",
+      "col": "Borne 1",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "fec8d99e60",
+      "type": "choice",
+      "label": "21. Achat d'un billet jusqu'à l'envoi du prix au TPE (sans carte) – Borne 2",
+      "group": "Monétique",
+      "page": 4,
+      "x": 276.3,
+      "y": 461.6,
+      "w": 54.2,
+      "h": 91.4,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "21. Achat d'un billet jusqu'à l'envoi du prix au TPE (sans carte)",
+      "col": "Borne 2",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "f48102718c",
+      "type": "choice",
+      "label": "21. Achat d'un billet jusqu'à l'envoi du prix au TPE (sans carte) – Borne 3",
+      "group": "Monétique",
+      "page": 4,
+      "x": 332.9,
+      "y": 461.6,
+      "w": 55.5,
+      "h": 91.4,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "21. Achat d'un billet jusqu'à l'envoi du prix au TPE (sans carte)",
+      "col": "Borne 3",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "f7335dd7f0",
+      "type": "choice",
+      "label": "21. Achat d'un billet jusqu'à l'envoi du prix au TPE (sans carte) – Borne 4",
+      "group": "Monétique",
+      "page": 4,
+      "x": 390.8,
+      "y": 461.6,
+      "w": 54.3,
+      "h": 91.4,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "21. Achat d'un billet jusqu'à l'envoi du prix au TPE (sans carte)",
+      "col": "Borne 4",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "fe23317e2f",
+      "type": "choice",
+      "label": "21. Achat d'un billet jusqu'à l'envoi du prix au TPE (sans carte) – Borne 5",
+      "group": "Monétique",
+      "page": 4,
+      "x": 447.5,
+      "y": 461.6,
+      "w": 54.5,
+      "h": 91.4,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "21. Achat d'un billet jusqu'à l'envoi du prix au TPE (sans carte)",
+      "col": "Borne 5",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "f98593822a",
+      "type": "choice",
+      "label": "21. Achat d'un billet jusqu'à l'envoi du prix au TPE (sans carte) – Borne 6",
+      "group": "Monétique",
+      "page": 4,
+      "x": 504.4,
+      "y": 461.6,
+      "w": 56.0,
+      "h": 91.4,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "21. Achat d'un billet jusqu'à l'envoi du prix au TPE (sans carte)",
+      "col": "Borne 6",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "f7d2d7894d",
+      "type": "choice",
+      "label": "22. Caméra de proximité (déclenchement de l'interface) – Borne 1",
+      "group": "Caméra de proximité",
+      "page": 4,
+      "x": 220.0,
+      "y": 606.5,
+      "w": 53.9,
+      "h": 104.6,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "22. Caméra de proximité (déclenchement de l'interface)",
+      "col": "Borne 1",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "f44a2a52e6",
+      "type": "choice",
+      "label": "22. Caméra de proximité (déclenchement de l'interface) – Borne 2",
+      "group": "Caméra de proximité",
+      "page": 4,
+      "x": 276.3,
+      "y": 606.5,
+      "w": 54.2,
+      "h": 104.6,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "22. Caméra de proximité (déclenchement de l'interface)",
+      "col": "Borne 2",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "f772f3a53e",
+      "type": "choice",
+      "label": "22. Caméra de proximité (déclenchement de l'interface) – Borne 3",
+      "group": "Caméra de proximité",
+      "page": 4,
+      "x": 332.9,
+      "y": 606.5,
+      "w": 55.5,
+      "h": 104.6,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "22. Caméra de proximité (déclenchement de l'interface)",
+      "col": "Borne 3",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "f9dc1ccff3",
+      "type": "choice",
+      "label": "22. Caméra de proximité (déclenchement de l'interface) – Borne 4",
+      "group": "Caméra de proximité",
+      "page": 4,
+      "x": 390.8,
+      "y": 606.5,
+      "w": 54.3,
+      "h": 104.6,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "22. Caméra de proximité (déclenchement de l'interface)",
+      "col": "Borne 4",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "f2d6365c4f",
+      "type": "choice",
+      "label": "22. Caméra de proximité (déclenchement de l'interface) – Borne 5",
+      "group": "Caméra de proximité",
+      "page": 4,
+      "x": 447.5,
+      "y": 606.5,
+      "w": 54.5,
+      "h": 104.6,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "22. Caméra de proximité (déclenchement de l'interface)",
+      "col": "Borne 5",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "f929a807db",
+      "type": "choice",
+      "label": "22. Caméra de proximité (déclenchement de l'interface) – Borne 6",
+      "group": "Caméra de proximité",
+      "page": 4,
+      "x": 504.4,
+      "y": 606.5,
+      "w": 56.0,
+      "h": 104.6,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "22. Caméra de proximité (déclenchement de l'interface)",
+      "col": "Borne 6",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "f5d6f1036e",
+      "type": "choice",
+      "label": "23. Monnayeur CI-10 : câble RJ45 + prise 230 V – Borne 1",
+      "group": "Monnayeur – Affinity Box (à barrer si non applicable)",
+      "page": 5,
+      "x": 220.6,
+      "y": 654.6,
+      "w": 54.2,
+      "h": 51.0,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "23. Monnayeur CI-10 : câble RJ45 + prise 230 V",
+      "col": "Borne 1",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "fee375ecc3",
+      "type": "choice",
+      "label": "23. Monnayeur CI-10 : câble RJ45 + prise 230 V – Borne 2",
+      "group": "Monnayeur – Affinity Box (à barrer si non applicable)",
+      "page": 5,
+      "x": 277.2,
+      "y": 654.6,
+      "w": 54.4,
+      "h": 51.0,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "23. Monnayeur CI-10 : câble RJ45 + prise 230 V",
+      "col": "Borne 2",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "f4ae1d537d",
+      "type": "choice",
+      "label": "23. Monnayeur CI-10 : câble RJ45 + prise 230 V – Borne 3",
+      "group": "Monnayeur – Affinity Box (à barrer si non applicable)",
+      "page": 5,
+      "x": 334.0,
+      "y": 654.6,
+      "w": 54.2,
+      "h": 51.0,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "23. Monnayeur CI-10 : câble RJ45 + prise 230 V",
+      "col": "Borne 3",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "f54143acae",
+      "type": "choice",
+      "label": "23. Monnayeur CI-10 : câble RJ45 + prise 230 V – Borne 4",
+      "group": "Monnayeur – Affinity Box (à barrer si non applicable)",
+      "page": 5,
+      "x": 390.6,
+      "y": 654.6,
+      "w": 53.5,
+      "h": 51.0,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "23. Monnayeur CI-10 : câble RJ45 + prise 230 V",
+      "col": "Borne 4",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "fc53ff197e",
+      "type": "choice",
+      "label": "23. Monnayeur CI-10 : câble RJ45 + prise 230 V – Borne 5",
+      "group": "Monnayeur – Affinity Box (à barrer si non applicable)",
+      "page": 5,
+      "x": 446.5,
+      "y": 654.6,
+      "w": 55.2,
+      "h": 51.0,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "23. Monnayeur CI-10 : câble RJ45 + prise 230 V",
+      "col": "Borne 5",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "f9002b4e12",
+      "type": "choice",
+      "label": "23. Monnayeur CI-10 : câble RJ45 + prise 230 V – Borne 6",
+      "group": "Monnayeur – Affinity Box (à barrer si non applicable)",
+      "page": 5,
+      "x": 504.1,
+      "y": 654.6,
+      "w": 56.3,
+      "h": 51.0,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "23. Monnayeur CI-10 : câble RJ45 + prise 230 V",
+      "col": "Borne 6",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "f269540d06",
+      "type": "choice",
+      "label": "24. Jeu de clé des réservoirs du monnayeur CI-10 – Borne 1",
+      "group": "Monnayeur – Affinity Box (à barrer si non applicable)",
+      "page": 5,
+      "x": 220.6,
+      "y": 708.8,
+      "w": 54.2,
+      "h": 37.6,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "24. Jeu de clé des réservoirs du monnayeur CI-10",
+      "col": "Borne 1",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "f9a227149c",
+      "type": "choice",
+      "label": "24. Jeu de clé des réservoirs du monnayeur CI-10 – Borne 2",
+      "group": "Monnayeur – Affinity Box (à barrer si non applicable)",
+      "page": 5,
+      "x": 277.2,
+      "y": 708.8,
+      "w": 54.4,
+      "h": 37.6,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "24. Jeu de clé des réservoirs du monnayeur CI-10",
+      "col": "Borne 2",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "fe0e3911bd",
+      "type": "choice",
+      "label": "24. Jeu de clé des réservoirs du monnayeur CI-10 – Borne 3",
+      "group": "Monnayeur – Affinity Box (à barrer si non applicable)",
+      "page": 5,
+      "x": 334.0,
+      "y": 708.8,
+      "w": 54.2,
+      "h": 37.6,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "24. Jeu de clé des réservoirs du monnayeur CI-10",
+      "col": "Borne 3",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "f96482c427",
+      "type": "choice",
+      "label": "24. Jeu de clé des réservoirs du monnayeur CI-10 – Borne 4",
+      "group": "Monnayeur – Affinity Box (à barrer si non applicable)",
+      "page": 5,
+      "x": 390.6,
+      "y": 708.8,
+      "w": 53.5,
+      "h": 37.6,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "24. Jeu de clé des réservoirs du monnayeur CI-10",
+      "col": "Borne 4",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "f2f9a2ffd6",
+      "type": "choice",
+      "label": "24. Jeu de clé des réservoirs du monnayeur CI-10 – Borne 5",
+      "group": "Monnayeur – Affinity Box (à barrer si non applicable)",
+      "page": 5,
+      "x": 446.5,
+      "y": 708.8,
+      "w": 55.2,
+      "h": 37.6,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "24. Jeu de clé des réservoirs du monnayeur CI-10",
+      "col": "Borne 5",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "faaac98956",
+      "type": "choice",
+      "label": "24. Jeu de clé des réservoirs du monnayeur CI-10 – Borne 6",
+      "group": "Monnayeur – Affinity Box (à barrer si non applicable)",
+      "page": 5,
+      "x": 504.1,
+      "y": 708.8,
+      "w": 56.3,
+      "h": 37.6,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "24. Jeu de clé des réservoirs du monnayeur CI-10",
+      "col": "Borne 6",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "f6521c81d3",
+      "type": "choice",
+      "label": "25. Jeu de clé I-Button Affinity Box (jaune/rouge) – Borne 1",
+      "group": "Monnayeur – Affinity Box (à barrer si non applicable)",
+      "page": 5,
+      "x": 220.6,
+      "y": 749.6,
+      "w": 54.2,
+      "h": 24.2,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "25. Jeu de clé I-Button Affinity Box (jaune/rouge)",
+      "col": "Borne 1",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "fba202bd0a",
+      "type": "choice",
+      "label": "25. Jeu de clé I-Button Affinity Box (jaune/rouge) – Borne 2",
+      "group": "Monnayeur – Affinity Box (à barrer si non applicable)",
+      "page": 5,
+      "x": 277.2,
+      "y": 749.6,
+      "w": 54.4,
+      "h": 24.2,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "25. Jeu de clé I-Button Affinity Box (jaune/rouge)",
+      "col": "Borne 2",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "f3f8d1d462",
+      "type": "choice",
+      "label": "25. Jeu de clé I-Button Affinity Box (jaune/rouge) – Borne 3",
+      "group": "Monnayeur – Affinity Box (à barrer si non applicable)",
+      "page": 5,
+      "x": 334.0,
+      "y": 749.6,
+      "w": 54.2,
+      "h": 24.2,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "25. Jeu de clé I-Button Affinity Box (jaune/rouge)",
+      "col": "Borne 3",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "f78c0929a2",
+      "type": "choice",
+      "label": "25. Jeu de clé I-Button Affinity Box (jaune/rouge) – Borne 4",
+      "group": "Monnayeur – Affinity Box (à barrer si non applicable)",
+      "page": 5,
+      "x": 390.6,
+      "y": 749.6,
+      "w": 53.5,
+      "h": 24.2,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "25. Jeu de clé I-Button Affinity Box (jaune/rouge)",
+      "col": "Borne 4",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "f327916f92",
+      "type": "choice",
+      "label": "25. Jeu de clé I-Button Affinity Box (jaune/rouge) – Borne 5",
+      "group": "Monnayeur – Affinity Box (à barrer si non applicable)",
+      "page": 5,
+      "x": 446.5,
+      "y": 749.6,
+      "w": 55.2,
+      "h": 24.2,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "25. Jeu de clé I-Button Affinity Box (jaune/rouge)",
+      "col": "Borne 5",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "f6f591f1b5",
+      "type": "choice",
+      "label": "25. Jeu de clé I-Button Affinity Box (jaune/rouge) – Borne 6",
+      "group": "Monnayeur – Affinity Box (à barrer si non applicable)",
+      "page": 5,
+      "x": 504.1,
+      "y": 749.6,
+      "w": 56.3,
+      "h": 24.2,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "25. Jeu de clé I-Button Affinity Box (jaune/rouge)",
+      "col": "Borne 6",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "fddd38b9fe",
+      "type": "choice",
+      "label": "26. Ouverture/fermeture des accès aux monnayeurs – Borne 1",
+      "group": "Monnayeur – Affinity Box (à barrer si non applicable)",
+      "page": 6,
+      "x": 220.6,
+      "y": 135.8,
+      "w": 54.2,
+      "h": 24.0,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "26. Ouverture/fermeture des accès aux monnayeurs",
+      "col": "Borne 1",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "fddc6ddbcb",
+      "type": "choice",
+      "label": "26. Ouverture/fermeture des accès aux monnayeurs – Borne 2",
+      "group": "Monnayeur – Affinity Box (à barrer si non applicable)",
+      "page": 6,
+      "x": 277.2,
+      "y": 135.8,
+      "w": 54.4,
+      "h": 24.0,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "26. Ouverture/fermeture des accès aux monnayeurs",
+      "col": "Borne 2",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "fdea7b668a",
+      "type": "choice",
+      "label": "26. Ouverture/fermeture des accès aux monnayeurs – Borne 3",
+      "group": "Monnayeur – Affinity Box (à barrer si non applicable)",
+      "page": 6,
+      "x": 334.0,
+      "y": 135.8,
+      "w": 54.2,
+      "h": 24.0,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "26. Ouverture/fermeture des accès aux monnayeurs",
+      "col": "Borne 3",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "f0718e5271",
+      "type": "choice",
+      "label": "26. Ouverture/fermeture des accès aux monnayeurs – Borne 4",
+      "group": "Monnayeur – Affinity Box (à barrer si non applicable)",
+      "page": 6,
+      "x": 390.6,
+      "y": 135.8,
+      "w": 53.5,
+      "h": 24.0,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "26. Ouverture/fermeture des accès aux monnayeurs",
+      "col": "Borne 4",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "f1fbba71b4",
+      "type": "choice",
+      "label": "26. Ouverture/fermeture des accès aux monnayeurs – Borne 5",
+      "group": "Monnayeur – Affinity Box (à barrer si non applicable)",
+      "page": 6,
+      "x": 446.5,
+      "y": 135.8,
+      "w": 55.2,
+      "h": 24.0,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "26. Ouverture/fermeture des accès aux monnayeurs",
+      "col": "Borne 5",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "fcc0cb4a67",
+      "type": "choice",
+      "label": "26. Ouverture/fermeture des accès aux monnayeurs – Borne 6",
+      "group": "Monnayeur – Affinity Box (à barrer si non applicable)",
+      "page": 6,
+      "x": 504.1,
+      "y": 135.8,
+      "w": 56.3,
+      "h": 24.0,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "26. Ouverture/fermeture des accès aux monnayeurs",
+      "col": "Borne 6",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "fbe2dfd5f8",
+      "type": "choice",
+      "label": "27. Achat d'un ticket en cash (billets et pièces) – Borne 1",
+      "group": "Monnayeur – Affinity Box (à barrer si non applicable)",
+      "page": 6,
+      "x": 220.6,
+      "y": 163.0,
+      "w": 54.2,
+      "h": 51.1,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "27. Achat d'un ticket en cash (billets et pièces)",
+      "col": "Borne 1",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "f2ba36df39",
+      "type": "choice",
+      "label": "27. Achat d'un ticket en cash (billets et pièces) – Borne 2",
+      "group": "Monnayeur – Affinity Box (à barrer si non applicable)",
+      "page": 6,
+      "x": 277.2,
+      "y": 163.0,
+      "w": 54.4,
+      "h": 51.1,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "27. Achat d'un ticket en cash (billets et pièces)",
+      "col": "Borne 2",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "f6e6c2ff56",
+      "type": "choice",
+      "label": "27. Achat d'un ticket en cash (billets et pièces) – Borne 3",
+      "group": "Monnayeur – Affinity Box (à barrer si non applicable)",
+      "page": 6,
+      "x": 334.0,
+      "y": 163.0,
+      "w": 54.2,
+      "h": 51.1,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "27. Achat d'un ticket en cash (billets et pièces)",
+      "col": "Borne 3",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "f564757f47",
+      "type": "choice",
+      "label": "27. Achat d'un ticket en cash (billets et pièces) – Borne 4",
+      "group": "Monnayeur – Affinity Box (à barrer si non applicable)",
+      "page": 6,
+      "x": 390.6,
+      "y": 163.0,
+      "w": 53.5,
+      "h": 51.1,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "27. Achat d'un ticket en cash (billets et pièces)",
+      "col": "Borne 4",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "f4a17da27f",
+      "type": "choice",
+      "label": "27. Achat d'un ticket en cash (billets et pièces) – Borne 5",
+      "group": "Monnayeur – Affinity Box (à barrer si non applicable)",
+      "page": 6,
+      "x": 446.5,
+      "y": 163.0,
+      "w": 55.2,
+      "h": 51.1,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "27. Achat d'un ticket en cash (billets et pièces)",
+      "col": "Borne 5",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "fd0270e733",
+      "type": "choice",
+      "label": "27. Achat d'un ticket en cash (billets et pièces) – Borne 6",
+      "group": "Monnayeur – Affinity Box (à barrer si non applicable)",
+      "page": 6,
+      "x": 504.1,
+      "y": 163.0,
+      "w": 56.3,
+      "h": 51.1,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "27. Achat d'un ticket en cash (billets et pièces)",
+      "col": "Borne 6",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "f2865d5447",
+      "type": "choice",
+      "label": "28. Validation réseau monnayeur avec le SQUAD Informatique – Borne 1",
+      "group": "Monnayeur – Affinity Box (à barrer si non applicable)",
+      "page": 6,
+      "x": 220.6,
+      "y": 217.3,
+      "w": 54.2,
+      "h": 51.0,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "28. Validation réseau monnayeur avec le SQUAD Informatique",
+      "col": "Borne 1",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "f254701288",
+      "type": "choice",
+      "label": "28. Validation réseau monnayeur avec le SQUAD Informatique – Borne 2",
+      "group": "Monnayeur – Affinity Box (à barrer si non applicable)",
+      "page": 6,
+      "x": 277.2,
+      "y": 217.3,
+      "w": 54.4,
+      "h": 51.0,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "28. Validation réseau monnayeur avec le SQUAD Informatique",
+      "col": "Borne 2",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "f5a5f67e99",
+      "type": "choice",
+      "label": "28. Validation réseau monnayeur avec le SQUAD Informatique – Borne 3",
+      "group": "Monnayeur – Affinity Box (à barrer si non applicable)",
+      "page": 6,
+      "x": 334.0,
+      "y": 217.3,
+      "w": 54.2,
+      "h": 51.0,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "28. Validation réseau monnayeur avec le SQUAD Informatique",
+      "col": "Borne 3",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "f4b0c83298",
+      "type": "choice",
+      "label": "28. Validation réseau monnayeur avec le SQUAD Informatique – Borne 4",
+      "group": "Monnayeur – Affinity Box (à barrer si non applicable)",
+      "page": 6,
+      "x": 390.6,
+      "y": 217.3,
+      "w": 53.5,
+      "h": 51.0,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "28. Validation réseau monnayeur avec le SQUAD Informatique",
+      "col": "Borne 4",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "fc3645df99",
+      "type": "choice",
+      "label": "28. Validation réseau monnayeur avec le SQUAD Informatique – Borne 5",
+      "group": "Monnayeur – Affinity Box (à barrer si non applicable)",
+      "page": 6,
+      "x": 446.5,
+      "y": 217.3,
+      "w": 55.2,
+      "h": 51.0,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "28. Validation réseau monnayeur avec le SQUAD Informatique",
+      "col": "Borne 5",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "f3a6ffd53c",
+      "type": "choice",
+      "label": "28. Validation réseau monnayeur avec le SQUAD Informatique – Borne 6",
+      "group": "Monnayeur – Affinity Box (à barrer si non applicable)",
+      "page": 6,
+      "x": 504.1,
+      "y": 217.3,
+      "w": 56.3,
+      "h": 51.0,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "28. Validation réseau monnayeur avec le SQUAD Informatique",
+      "col": "Borne 6",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "fdf6a63458",
+      "type": "choice",
+      "label": "29. Parcours client global testé par le responsable – Borne 1",
+      "group": "Documentation et signature",
+      "page": 6,
+      "x": 220.6,
+      "y": 340.0,
+      "w": 54.2,
+      "h": 37.6,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "29. Parcours client global testé par le responsable",
+      "col": "Borne 1",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "fabf2486fe",
+      "type": "choice",
+      "label": "29. Parcours client global testé par le responsable – Borne 2",
+      "group": "Documentation et signature",
+      "page": 6,
+      "x": 277.2,
+      "y": 340.0,
+      "w": 54.4,
+      "h": 37.6,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "29. Parcours client global testé par le responsable",
+      "col": "Borne 2",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "f063b26efc",
+      "type": "choice",
+      "label": "29. Parcours client global testé par le responsable – Borne 3",
+      "group": "Documentation et signature",
+      "page": 6,
+      "x": 334.0,
+      "y": 340.0,
+      "w": 54.2,
+      "h": 37.6,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "29. Parcours client global testé par le responsable",
+      "col": "Borne 3",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "f8348ae0e2",
+      "type": "choice",
+      "label": "29. Parcours client global testé par le responsable – Borne 4",
+      "group": "Documentation et signature",
+      "page": 6,
+      "x": 390.6,
+      "y": 340.0,
+      "w": 53.5,
+      "h": 37.6,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "29. Parcours client global testé par le responsable",
+      "col": "Borne 4",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "f6e6a63f6e",
+      "type": "choice",
+      "label": "29. Parcours client global testé par le responsable – Borne 5",
+      "group": "Documentation et signature",
+      "page": 6,
+      "x": 446.5,
+      "y": 340.0,
+      "w": 55.2,
+      "h": 37.6,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "29. Parcours client global testé par le responsable",
+      "col": "Borne 5",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "f0f4a59f0e",
+      "type": "choice",
+      "label": "29. Parcours client global testé par le responsable – Borne 6",
+      "group": "Documentation et signature",
+      "page": 6,
+      "x": 504.1,
+      "y": 340.0,
+      "w": 56.3,
+      "h": 37.6,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "29. Parcours client global testé par le responsable",
+      "col": "Borne 6",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "fc30000528",
+      "type": "choice",
+      "label": "30. Remise de la documentation utilisateurs – Borne 1",
+      "group": "Documentation et signature",
+      "page": 6,
+      "x": 220.6,
+      "y": 380.8,
+      "w": 54.2,
+      "h": 24.2,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "30. Remise de la documentation utilisateurs",
+      "col": "Borne 1",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "fe378b43e2",
+      "type": "choice",
+      "label": "30. Remise de la documentation utilisateurs – Borne 2",
+      "group": "Documentation et signature",
+      "page": 6,
+      "x": 277.2,
+      "y": 380.8,
+      "w": 54.4,
+      "h": 24.2,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "30. Remise de la documentation utilisateurs",
+      "col": "Borne 2",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "f1d21b08e7",
+      "type": "choice",
+      "label": "30. Remise de la documentation utilisateurs – Borne 3",
+      "group": "Documentation et signature",
+      "page": 6,
+      "x": 334.0,
+      "y": 380.8,
+      "w": 54.2,
+      "h": 24.2,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "30. Remise de la documentation utilisateurs",
+      "col": "Borne 3",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "f7d525ae2a",
+      "type": "choice",
+      "label": "30. Remise de la documentation utilisateurs – Borne 4",
+      "group": "Documentation et signature",
+      "page": 6,
+      "x": 390.6,
+      "y": 380.8,
+      "w": 53.5,
+      "h": 24.2,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "30. Remise de la documentation utilisateurs",
+      "col": "Borne 4",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "f0522fa130",
+      "type": "choice",
+      "label": "30. Remise de la documentation utilisateurs – Borne 5",
+      "group": "Documentation et signature",
+      "page": 6,
+      "x": 446.5,
+      "y": 380.8,
+      "w": 55.2,
+      "h": 24.2,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "30. Remise de la documentation utilisateurs",
+      "col": "Borne 5",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "f0ff08fd33",
+      "type": "choice",
+      "label": "30. Remise de la documentation utilisateurs – Borne 6",
+      "group": "Documentation et signature",
+      "page": 6,
+      "x": 504.1,
+      "y": 380.8,
+      "w": 56.3,
+      "h": 24.2,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "30. Remise de la documentation utilisateurs",
+      "col": "Borne 6",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "f8ccd4ed4b",
+      "type": "choice",
+      "label": "31. PV signé par le client – Borne 1",
+      "group": "Documentation et signature",
+      "page": 6,
+      "x": 220.6,
+      "y": 408.2,
+      "w": 54.2,
+      "h": 17.3,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "31. PV signé par le client",
+      "col": "Borne 1",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "f2001f316c",
+      "type": "choice",
+      "label": "31. PV signé par le client – Borne 2",
+      "group": "Documentation et signature",
+      "page": 6,
+      "x": 277.2,
+      "y": 408.2,
+      "w": 54.4,
+      "h": 17.3,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "31. PV signé par le client",
+      "col": "Borne 2",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "f4e6028652",
+      "type": "choice",
+      "label": "31. PV signé par le client – Borne 3",
+      "group": "Documentation et signature",
+      "page": 6,
+      "x": 334.0,
+      "y": 408.2,
+      "w": 54.2,
+      "h": 17.3,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "31. PV signé par le client",
+      "col": "Borne 3",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "f228a96258",
+      "type": "choice",
+      "label": "31. PV signé par le client – Borne 4",
+      "group": "Documentation et signature",
+      "page": 6,
+      "x": 390.6,
+      "y": 408.2,
+      "w": 53.5,
+      "h": 17.3,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "31. PV signé par le client",
+      "col": "Borne 4",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "f0d8681474",
+      "type": "choice",
+      "label": "31. PV signé par le client – Borne 5",
+      "group": "Documentation et signature",
+      "page": 6,
+      "x": 446.5,
+      "y": 408.2,
+      "w": 55.2,
+      "h": 17.3,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "31. PV signé par le client",
+      "col": "Borne 5",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "f6b174bb5a",
+      "type": "choice",
+      "label": "31. PV signé par le client – Borne 6",
+      "group": "Documentation et signature",
+      "page": 6,
+      "x": 504.1,
+      "y": 408.2,
+      "w": 56.3,
+      "h": 17.3,
+      "fontSize": 9,
+      "align": "center",
+      "options": [
+        {
+          "label": "OK",
+          "tone": "v-ok",
+          "color": "#D8E4BC"
+        },
+        {
+          "label": "NOK",
+          "tone": "v-nok",
+          "color": "#E6B8B7"
+        }
+      ],
+      "choiceMode": "color",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "",
+      "row": "31. PV signé par le client",
+      "col": "Borne 6",
+      "rowHead": "Contrôle"
+    },
+    {
+      "id": "faa7b60f83",
+      "type": "multiline",
+      "label": "Commentaires – Installation physique de la borne",
+      "group": "Installation physique de la borne",
+      "page": 2,
+      "x": 101,
+      "y": 381.7,
+      "w": 459,
+      "h": 29.1,
+      "fontSize": 8.5,
+      "align": "left",
+      "options": [],
+      "choiceMode": "text",
+      "mark": "x",
+      "lineHeight": 10,
+      "auto": ""
+    },
+    {
+      "id": "fe8f51b979",
+      "type": "multiline",
+      "label": "Commentaires – Aspect général de la borne",
+      "group": "Aspect général de la borne",
+      "page": 2,
+      "x": 101,
+      "y": 516.1,
+      "w": 459,
+      "h": 29.2,
+      "fontSize": 8.5,
+      "align": "left",
+      "options": [],
+      "choiceMode": "text",
+      "mark": "x",
+      "lineHeight": 10,
+      "auto": ""
+    },
+    {
+      "id": "f84756d7b3",
+      "type": "multiline",
+      "label": "Commentaires – Ouverture / fermeture des portes",
+      "group": "Ouverture / fermeture des portes",
+      "page": 2,
+      "x": 101,
+      "y": 690.4,
+      "w": 459,
+      "h": 29.1,
+      "fontSize": 8.5,
+      "align": "left",
+      "options": [],
+      "choiceMode": "text",
+      "mark": "x",
+      "lineHeight": 10,
+      "auto": ""
+    },
+    {
+      "id": "f1d0467c7d",
+      "type": "multiline",
+      "label": "Commentaires – Test arrêt / marche de la borne",
+      "group": "Test arrêt / marche de la borne",
+      "page": 3,
+      "x": 101,
+      "y": 210.9,
+      "w": 459,
+      "h": 45.7,
+      "fontSize": 8.5,
+      "align": "left",
+      "options": [],
+      "choiceMode": "text",
+      "mark": "x",
+      "lineHeight": 10,
+      "auto": ""
+    },
+    {
+      "id": "ffdc00c9cd",
+      "type": "multiline",
+      "label": "Commentaires – Écran",
+      "group": "Écran",
+      "page": 3,
+      "x": 101,
+      "y": 310.1,
+      "w": 459,
+      "h": 45.6,
+      "fontSize": 8.5,
+      "align": "left",
+      "options": [],
+      "choiceMode": "text",
+      "mark": "x",
+      "lineHeight": 10,
+      "auto": ""
+    },
+    {
+      "id": "fe47d19c62",
+      "type": "multiline",
+      "label": "Commentaires – Réseau",
+      "group": "Réseau",
+      "page": 3,
+      "x": 101,
+      "y": 432.9,
+      "w": 459,
+      "h": 45.5,
+      "fontSize": 8.5,
+      "align": "left",
+      "options": [],
+      "choiceMode": "text",
+      "mark": "x",
+      "lineHeight": 10,
+      "auto": ""
+    },
+    {
+      "id": "f93cf9bd74",
+      "type": "multiline",
+      "label": "Commentaires – Contrôle des périphériques – Logiciel",
+      "group": "Contrôle des périphériques – Logiciel",
+      "page": 4,
+      "x": 101,
+      "y": 162.6,
+      "w": 459,
+      "h": 45.6,
+      "fontSize": 8.5,
+      "align": "left",
+      "options": [],
+      "choiceMode": "text",
+      "mark": "x",
+      "lineHeight": 10,
+      "auto": ""
+    },
+    {
+      "id": "fdeb85f3cb",
+      "type": "multiline",
+      "label": "Commentaires – Scanner",
+      "group": "Scanner",
+      "page": 4,
+      "x": 101,
+      "y": 310.4,
+      "w": 459,
+      "h": 45.7,
+      "fontSize": 8.5,
+      "align": "left",
+      "options": [],
+      "choiceMode": "text",
+      "mark": "x",
+      "lineHeight": 10,
+      "auto": ""
+    },
+    {
+      "id": "fb871b02be",
+      "type": "multiline",
+      "label": "Commentaires – Imprimante",
+      "group": "Imprimante",
+      "page": 4,
+      "x": 101,
+      "y": 395.1,
+      "w": 459,
+      "h": 45.5,
+      "fontSize": 8.5,
+      "align": "left",
+      "options": [],
+      "choiceMode": "text",
+      "mark": "x",
+      "lineHeight": 10,
+      "auto": ""
+    },
+    {
+      "id": "f82aa28235",
+      "type": "multiline",
+      "label": "Commentaires – Monétique",
+      "group": "Monétique",
+      "page": 4,
+      "x": 101,
+      "y": 556.2,
+      "w": 459,
+      "h": 29.3,
+      "fontSize": 8.5,
+      "align": "left",
+      "options": [],
+      "choiceMode": "text",
+      "mark": "x",
+      "lineHeight": 10,
+      "auto": ""
+    },
+    {
+      "id": "f9172ce00e",
+      "type": "multiline",
+      "label": "Commentaires – Caméra de proximité",
+      "group": "Caméra de proximité",
+      "page": 4,
+      "x": 101,
+      "y": 714.4,
+      "w": 459,
+      "h": 63.5,
+      "fontSize": 8.5,
+      "align": "left",
+      "options": [],
+      "choiceMode": "text",
+      "mark": "x",
+      "lineHeight": 10,
+      "auto": ""
+    },
+    {
+      "id": "fa9021b87a",
+      "type": "multiline",
+      "label": "Commentaires – Monnayeur – Affinity Box (à barrer si non applicable)",
+      "group": "Monnayeur – Affinity Box (à barrer si non applicable)",
+      "page": 6,
+      "x": 101,
+      "y": 271.6,
+      "w": 459,
+      "h": 50.1,
+      "fontSize": 8.5,
+      "align": "left",
+      "options": [],
+      "choiceMode": "text",
+      "mark": "x",
+      "lineHeight": 10,
+      "auto": ""
+    },
+    {
+      "id": "f81ed7512e",
+      "type": "multiline",
+      "label": "Commentaires – Documentation et signature",
+      "group": "Documentation et signature",
+      "page": 6,
+      "x": 101,
+      "y": 428.8,
+      "w": 459,
+      "h": 45.6,
+      "fontSize": 8.5,
+      "align": "left",
+      "options": [],
+      "choiceMode": "text",
+      "mark": "x",
+      "lineHeight": 10,
+      "auto": ""
+    },
+    {
+      "id": "f8f26da0ca",
+      "type": "multiline",
+      "label": "Commentaires supplémentaires",
+      "group": "Commentaires supplémentaires",
+      "page": 6,
+      "x": 30,
+      "y": 521,
+      "w": 535,
+      "h": 152,
+      "fontSize": 9,
+      "align": "left",
+      "options": [],
+      "choiceMode": "text",
+      "mark": "x",
+      "lineHeight": 13.9,
+      "auto": "",
+      "eraseBg": true
+    },
+    {
+      "id": "f5ca921726",
+      "type": "signature",
+      "label": "Signature – Responsable du site",
+      "group": "Signatures",
+      "page": 7,
+      "x": 40,
+      "y": 150,
+      "w": 230,
+      "h": 110,
+      "fontSize": 0,
+      "align": "left",
+      "options": [],
+      "choiceMode": "text",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": ""
+    },
+    {
+      "id": "f8e2e75ae6",
+      "type": "signature",
+      "label": "Signature – Représentant Acrelec",
+      "group": "Signatures",
+      "page": 7,
+      "x": 310,
+      "y": 150,
+      "w": 240,
+      "h": 110,
+      "fontSize": 0,
+      "align": "left",
+      "options": [],
+      "choiceMode": "text",
+      "mark": "x",
+      "lineHeight": 0,
+      "auto": "tech-signature"
+    }
+  ],
+  "annexPhotos": [],
+  "category": "Borne de commande",
+  "clients": [
+    "Pathé Gaumont"
+  ],
+  "shortName": "Pathé Aurora/Affinity",
+  "keywords": [
+    "pathe",
+    "gaumont",
+    "aurora",
+    "k27",
+    "affinity box",
+    "monnayeur",
+    "cinema",
+    "borne"
+  ],
+  "optionalPages": []
+}
